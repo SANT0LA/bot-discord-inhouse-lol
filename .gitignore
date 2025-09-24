@@ -1,0 +1,14 @@
+# Arquivo de segredos
+.env
+
+# Banco de dados local (opcional, mas recomendado)
+*.db
+*.db-journal
+
+# Arquivos de cache e de sistema do Python
+__pycache__/
+*.pyc
+
+# Arquivos de configuração de editores de código
+.vscode/
+.idea/
